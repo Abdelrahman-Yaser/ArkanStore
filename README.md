@@ -1,13 +1,13 @@
-# 🛍️ Mannova — Full-Stack E-Commerce Platform
+# 🛍️ ArkanStore — Full-Stack E-Commerce Platform
 
-A complete e-commerce platform inspired by mannova.pk, built with **NestJS**, **PostgreSQL**, **Prisma ORM**, and **Next.js 14**.
+A complete e-commerce platform inspired by ArkanStore.pk, built with **NestJS**, **PostgreSQL**, **Prisma ORM**, and **Next.js 14**.
 
 ---
 
 ## 📁 Project Structure
 
 ```
-mannova/
+ArkanStore/
 ├── backend/          ← NestJS REST API
 │   ├── prisma/
 │   │   ├── schema.prisma      ← Database schema
@@ -70,7 +70,7 @@ mannova/
 
 ```bash
 git clone <your-repo>
-cd mannova
+cd ArkanStore
 ```
 
 ---
@@ -89,7 +89,7 @@ cp .env.example .env
 
 Edit `.env`:
 ```env
-DATABASE_URL="postgresql://postgres:yourpassword@localhost:5432/mannova_db"
+DATABASE_URL="postgresql://postgres:yourpassword@localhost:5432/ArkanStore_db"
 JWT_SECRET="your-super-secret-key-change-in-production"
 JWT_EXPIRES_IN="7d"
 PORT=3001
@@ -143,7 +143,7 @@ Frontend runs at: **http://localhost:3000**
 ## 🔑 Default Admin Account
 
 After seeding, login with:
-- **Email:** `admin@mannova.pk`
+- **Email:** `admin@ArkanStore.pk`
 - **Password:** `admin123`
 
 Access admin panel at: **http://localhost:3000/admin**
@@ -292,7 +292,7 @@ Run `npx prisma migrate deploy` on first deploy.
 
 ## 🎨 Design System
 
-The UI is based on the Mannova brand:
+The UI is based on the ArkanStore brand:
 - **Primary Color:** `#B07C3F` (warm gold/bronze)
 - **Dark:** `#1A1A1A`
 - **Surface:** `#FAF8F5` (warm off-white)
